@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"Stockroom\\Tests\\InventoryItemTest::test_it_can_add_stock":0.006,"Stockroom\\Tests\\InventoryItemTest::test_it_can_remove_stock":0,"Stockroom\\Tests\\InventoryItemTest::test_it_rejects_insufficient_stock":0.003,"Stockroom\\Tests\\InventoryItemTest::test_it_rejects_non_positive_quantities":0}}
