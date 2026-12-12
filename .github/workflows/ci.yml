@@ -6,16 +6,22 @@ on:
 
 jobs:
   tests:
+    name: Tests (PHP ${{}})
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Setup PHP
-        uses: actions/checkout@v4
+        uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.3'
+          php-version: ${{matrix.php-version}}
           coverage: none
+
+      - name: Validate composer configuration
+        run: composer validate --strict
 
       - name: Install dependencies
         run: composer install --prefer-dist --no-progress
