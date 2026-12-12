@@ -10,17 +10,17 @@ jobs:
     runs-on: ubuntu-latest
 
   steps:
-    - name: Checkout repository
+    -  name: Checkout repository
       uses: actions/checkout@v4
     
-    - name: Setup PHP
+    -  name: Setup PHP
       uses: shivammathur/setup-php@v2
       with:
           php-version: '8.3'
           coverage: none
           
-    - name: install dependencies
+    -  name: install dependencies
       run: composer install --prefer-dist --no-progress
     
-    - name: Run test
+    -  name: Run test
       run: composer test
