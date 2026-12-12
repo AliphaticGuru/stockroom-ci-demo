@@ -9,7 +9,7 @@ jobs:
     name: Test php 8.3
     runs-on: ubuntu-latest
 
-  steps:
+  Steps:
     -  name: Checkout repository
       uses: actions/checkout@v4
     
